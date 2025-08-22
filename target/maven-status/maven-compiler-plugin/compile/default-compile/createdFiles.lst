@@ -1,0 +1,7 @@
+com\movie\tracker\dao\MovieDAOImpl.class
+com\movie\tracker\dao\MovieDAO.class
+com\movie\tracker\model\Movie.class
+com\movie\tracker\servlet\AddMovieServlet.class
+com\movie\tracker\servlet\DeleteMovieServlet.class
+com\movie\tracker\util\DBUtil.class
+com\movie\tracker\servlet\EditMovieServlet.class
